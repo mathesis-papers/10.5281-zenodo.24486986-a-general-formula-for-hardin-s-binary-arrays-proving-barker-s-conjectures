@@ -1,11 +1,11 @@
 {
-  "schema": "mathesis.materials.v1",
-  "work": "hardin-barker-a202330",
-  "version": 2,
-  "repository_url": "https://github.com/mathesis-papers/hardin-barker-a202330",
-  "site_url": "https://papers.trureturing.org/hardin-barker-a202330/",
   "doi": "10.5281/zenodo.24486987",
   "reading": {},
+  "repository_url": "https://github.com/mathesis-papers/hardin-barker-a202330",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/hardin-barker-a202330/",
   "slides": [],
-  "visualizations": []
+  "version": 2,
+  "visualizations": [],
+  "work": "hardin-barker-a202330"
 }
